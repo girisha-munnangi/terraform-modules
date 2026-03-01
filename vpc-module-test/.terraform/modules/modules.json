@@ -1,1 +1,1 @@
-{"Modules":[{"Key":"","Source":"","Dir":"."}]}
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"vpc","Source":"git::https://github.com/girisha-munnangi/terraform-modules.git//tf-common-aws-vpc?ref=main","Dir":".terraform/modules/vpc/tf-common-aws-vpc"}]}
